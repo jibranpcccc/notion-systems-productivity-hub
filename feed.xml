@@ -4,10 +4,17 @@
     <title>Notion Systems &amp; Second Brain Hub</title>
     <link>https://notion-systems-productivity-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:39:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:53:04 GMT</lastBuildDate>
     <atom:link href="https://notion-systems-productivity-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: TechCrunch Productivity SaaS Releases (Telegram)</title>
+      <link>https://t.me/techcrunch</link>
+      <guid isPermaLink="false">https://notion-systems-productivity-hub.netlify.app/#notion-systems-second-brain-hub-telegram-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:53:04 GMT</pubDate>
+      <description>Newly verified community added to Notion Systems &amp; Second Brain Hub: Updates on enterprise collaboration platforms, AI copilot launches, and workplace software.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Tech Community Discord (Discord)</title>
       <link>https://discord.gg/tech</link>
       <guid isPermaLink="false">https://notion-systems-productivity-hub.netlify.app/#notion-systems-second-brain-hub-discord-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://notion-systems-productivity-hub.netlify.app/#notion-systems-second-brain-hub-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:24:19 GMT</pubDate>
       <description>Newly verified community added to Notion Systems &amp; Second Brain Hub: The premier community for Notion power users: Formula 2.0, relational databases, rollups, and dashboard design.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/linux Open Source OS (Reddit)</title>
-      <link>https://www.reddit.com/r/linux/</link>
-      <guid isPermaLink="false">https://notion-systems-productivity-hub.netlify.app/#notion-systems-productivity-hub-reddit-20261011-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:02:58 GMT</pubDate>
-      <description>Newly verified community added to Notion Systems &amp; Second Brain Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
     </item>
   </channel>
 </rss>
